@@ -1,5 +1,27 @@
-1. How to show spfile & pfile - To show spfile  command is =  SHOW PARAMETER SPFILE; 
+1. show spfile  command is =  SHOW PARAMETER SPFILE; 
                                                               SHOW PARAMETER PFILE;
- <img width="1808" height="623" alt="image" src="https://github.com/user-attachments/assets/95f66841-d65d-4c5b-a7d8-0ec556435479" />
+ 
+<img width="1808" height="623" alt="image" src="https://github.com/user-attachments/assets/95f66841-d65d-4c5b-a7d8-0ec556435479" />
 
-2. 
+2. show sga & pga command is = SHOW PARAMETER SGA;  &  SHOW PARAMETER PGA;
+
+<img width="1460" height="797" alt="image" src="https://github.com/user-attachments/assets/89cbbed7-ee1e-46af-8723-1692f303c43a" />
+
+3. show location of controlfile so command is = show parameter control_files; 
+
+<img width="1847" height="357" alt="image" src="https://github.com/user-attachments/assets/454de9d8-e74a-470c-8970-769e5f615759" />
+
+4. show the database name command is = show parameter db_name;
+
+<img width="1672" height="296" alt="image" src="https://github.com/user-attachments/assets/a5d54e11-39d5-40c5-b73e-e2217975f08b" />
+
+5. show  db block size so command is = show parameter db_block_size;
+
+<img width="1296" height="278" alt="image" src="https://github.com/user-attachments/assets/188e3b50-0903-4580-9651-ab1a57d3f9bd" />
+
+6. show undo_tablespace so command is = show parameter undo;
+
+<img width="1392" height="422" alt="image" src="https://github.com/user-attachments/assets/19f15d87-9e71-4b79-9fc7-74d3c4b9981c" />
+
+
+
