@@ -23,5 +23,13 @@
 
 <img width="1392" height="422" alt="image" src="https://github.com/user-attachments/assets/19f15d87-9e71-4b79-9fc7-74d3c4b9981c" />
 
+7.Location of spfile= show parameter spfile; rhen open anew tarminal then copy the spfile location then paste  into new tarminal - $cd /u01/app/oracle/product/19.0.0/dbhome_1/dbs      then
+           $ ll
+<img width="1566" height="396" alt="image" src="https://github.com/user-attachments/assets/4b796db5-9476-4e9f-ad6b-1c10fb12bc4f" />
+ 
+8. Read location of adam file and fra {first recovery area) - $cat initorcl.ora;
+<img width="1870" height="667" alt="image" src="https://github.com/user-attachments/assets/18259515-f6b3-4a40-a078-383f01922767" />
+
+9. 
 
 
