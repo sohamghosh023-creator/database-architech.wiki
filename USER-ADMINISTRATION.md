@@ -6,10 +6,10 @@
 2. to check number of user and their account status at db level.
     so command is -
 <img width="1067" height="251" alt="image" src="https://github.com/user-attachments/assets/b0707614-a0c2-4d26-8f13-f8adf51d21c2" />
+
 <img width="1781" height="500" alt="image" src="https://github.com/user-attachments/assets/b99b6685-64bc-4714-aca1-cc2a2bb5ae83" />
 
 3. to lock and unlock  user. so command is -
-
 <img width="947" height="342" alt="image" src="https://github.com/user-attachments/assets/e7ad7f2a-0517-4aed-9053-415fc30e5de5" />
  4.
 
