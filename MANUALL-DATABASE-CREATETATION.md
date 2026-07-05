@@ -18,28 +18,41 @@ the you can see init.ora file, open init.ora file. so command is- cat init.ora
 <img width="1911" height="691" alt="image" src="https://github.com/user-attachments/assets/15f1f3a9-b082-41e2-81a9-c1eff6808268" />
 4. to check its modified or not so command is -cat initorclz.ora
 <img width="1896" height="747" alt="image" src="https://github.com/user-attachments/assets/ba75a2fd-7d7b-440e-99b8-6f142d017e21" />
-5.
+5. make 3 directory control file1, control file2 and adump file location the ll for long list
+<img width="1332" height="767" alt="image" src="https://github.com/user-attachments/assets/74246eca-9b44-4351-9dd2-425dbb53d8d5" />
+6. next step  in copy the file password orapworclm or orcl then copy this to orapworclz. so command is -
+   cp orapworclm orapworclz
+<img width="1087" height="82" alt="image" src="https://github.com/user-attachments/assets/cae10082-755a-4dd5-96d1-d0d74f997bd8" />
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-1. Set your enviroment then, new sid . then sqlplus and password. then startup no moiunt;
+7. Set your environment then, new sid . then sqlplus and password. then startup nomount;
 <img width="1607" height="765" alt="image" src="https://github.com/user-attachments/assets/91f6a2ac-c510-4aa4-abc6-45792c9f7fe8" />
-2. create database -@/u01/app/oracle/product/19.0.0/dbhome_1/dbs/createdborclm.sql
+2. then run this script and change orclm to orclz - so command is - vi createdborclz.sql
+ [oracle@vbox dbs]$ cat createorclm.sql
+CREATE DATABASE orclm
+   USER SYS IDENTIFIED BY sys_password
+   USER SYSTEM IDENTIFIED BY system_password
+   LOGFILE GROUP 1 ('/u01/app/oracle/oradata/ORCLM/redo01.log') SIZE 100M,
+           GROUP 2 ('/u01/app/oracle/oradata/ORCLM/redo02.log') SIZE 100M,
+           GROUP 3 ('/u01/app/oracle/oradata/ORCLM/redo03.log') SIZE 100M
+   MAXLOGFILES 5
+   MAXLOGMEMBERS 5
+   MAXLOGHISTORY 1
+   MAXDATAFILES 100
+   CHARACTER SET US7ASCII
+   NATIONAL CHARACTER SET AL16UTF16
+   EXTENT MANAGEMENT LOCAL
+   DATAFILE '/u01/app/oracle/oradata/ORCLM/system01.dbf' SIZE 325M REUSE
+   SYSAUX DATAFILE '/u01/app/oracle/oradata/ORCLM/sysaux01.dbf' SIZE 325M REUSE
+   DEFAULT TABLESPACE users
+      DATAFILE '/u01/app/oracle/oradata/ORCLM/users01.dbf'
+      SIZE 500M REUSE AUTOEXTEND ON MAXSIZE UNLIMITED
+   DEFAULT TEMPORARY TABLESPACE tempts1
+      TEMPFILE '/u01/app/oracle/oradata/ORCLM/temp01.dbf'
+      SIZE 20M REUSE
+   UNDO TABLESPACE UNDOTBS1
+      DATAFILE '/u01/app/oracle/oradata/ORCLM/undotbs01.dbf'
+      SIZE 200M REUSE AUTOEXTEND ON MAXSIZE UNLIMITED
+8. then give this file permission command. so command is - chmod 775 createdborclz.sql  to show it -ls -ltr
+<img width="1211" height="680" alt="image" src="https://github.com/user-attachments/assets/90b0acd1-a620-4263-bd8c-4a2576a9f01a" />
+
+9. then run the command - @/u01/app/oracle/product/19.0.0/dbhome_1/dbs/createdborclz.sql;
