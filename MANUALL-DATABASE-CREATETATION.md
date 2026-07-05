@@ -56,3 +56,13 @@ CREATE DATABASE orclm
 <img width="1211" height="680" alt="image" src="https://github.com/user-attachments/assets/90b0acd1-a620-4263-bd8c-4a2576a9f01a" />
 
 9. then run the command - @/u01/app/oracle/product/19.0.0/dbhome_1/dbs/createdborclz.sql;
+<img width="1420" height="546" alt="image" src="https://github.com/user-attachments/assets/3ee0f9f1-6c29-4764-bf05-6fc75b0b3241" />
+10. creating database if you find error then check the photo under this line
+<img width="1282" height="810" alt="image" src="https://github.com/user-attachments/assets/a03934ba-dc01-4af3-a067-57b29f1b00d5" />
+<img width="1471" height="777" alt="image" src="https://github.com/user-attachments/assets/12330cef-5971-4b96-8b46-2d0fd4636da2" />
+11. next step is run the catalog command -@?/rdbms/admin/catalog.sql    it creates metadata
+<img width="1162" height="787" alt="image" src="https://github.com/user-attachments/assets/587da374-caf5-4178-9b6e-8f4a00ecedcc" />
+
+12. last step is run the catproc command -@?/rdbms/admin/catproc.sql   its creates previlegs
+<img width="1195" height="851" alt="image" src="https://github.com/user-attachments/assets/7508db5c-63c9-440e-b0e2-409f0bea40f8" />
+
