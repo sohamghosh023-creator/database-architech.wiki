@@ -32,7 +32,19 @@ and in the linux promt tnsping PROD
     then you ran $sqlplus/oracle@PROD
 <img width="1332" height="191" alt="image" src="https://github.com/user-attachments/assets/105376ca-7bd1-4854-812f-77b297365461" />
 <img width="1020" height="412" alt="image" src="https://github.com/user-attachments/assets/1f8f6c5e-2a82-4f3a-b54d-35d7ff5f14e9" />
-4. 
+4. to check status of a listener, so command is sql>!lsnrctl status
+<img width="1302" height="725" alt="image" src="https://github.com/user-attachments/assets/3e5cff6d-1a5f-4752-8ffd-5e775207cda3" />
+5. to reload the listener , command is - sql>!lsnrctl reload listener name
+<img width="1045" height="272" alt="image" src="https://github.com/user-attachments/assets/db2895ce-174e-4977-94df-1722d6fcddca" />
+6. to check listener status from os prompt. so command is -
+<img width="1260" height="637" alt="image" src="https://github.com/user-attachments/assets/7e1bec4d-74ed-451a-92eb-9e2bcaf29f94" />
+7. to check listener logs. so command is - 
+                   [oracle@vm2 admin]$ tail -50 /u01/app/oracle/diag/tnslsnr/vm2/listener/alert/log.xml
+<img width="1562" height="787" alt="image" src="https://github.com/user-attachments/assets/1005f1b0-b1eb-4881-b89a-f662538c6dc9" />
+8. to kill listener process (pid) from os prompt. so command is -
+<img width="1556" height="175" alt="image" src="https://github.com/user-attachments/assets/a83bec3e-3f74-4c85-a817-b6b9d509b77a" />
+
+
 
 
 
